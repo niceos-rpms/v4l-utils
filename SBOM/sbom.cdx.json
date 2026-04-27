@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.linuxtv.org/downloads/v4l-utils/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND GPL-2.0-only AND (GPL-2.0-only OR BSD-3-Clause) AND LicenseRef-Fedora-Public-Domain AND HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "v4l-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "v4l-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8c40fe6572c2e4800c5ea07e13cafb70adeb646bfb80edfa1025fd1320c0cb38"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "25ee1d613348837fc2430683628759ea1d3dada1b3c3a6545c641454724f61a0"
+        }
+      ],
+      "purl": "pkg:rpm/v4l-utils@1.32.0-1",
+      "type": "library",
+      "version": "1.32.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6828828a17775526eb93fb258a9294d1d1073d633c344dd71ecd4e7a1ffb7dfc"
+        }
+      ],
+      "name": "v4l-utils-1.32.0.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://www.linuxtv.org/downloads/v4l-utils//v4l-utils-1.32.0.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v4l-utils-1.32.0.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac717a3a8791b7e3a99d033e5fc2a4b2e1aeb08c957d6001638b1b9e1805fa3f"
+        }
+      ],
+      "name": "sbin-location.diff",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/v4l-utils/raw/rawhide/f/sbin-location.diff"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sbin-location.diff"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.linuxtv.org/downloads/v4l-utils/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND GPL-2.0-only AND (GPL-2.0-only OR BSD-3-Clause) AND LicenseRef-Fedora-Public-Domain AND HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "v4l-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "v4l-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.32.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8c40fe6572c2e4800c5ea07e13cafb70adeb646bfb80edfa1025fd1320c0cb38"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "25ee1d613348837fc2430683628759ea1d3dada1b3c3a6545c641454724f61a0"
+        }
+      ],
+      "purl": "pkg:rpm/v4l-utils@1.32.0-1",
+      "type": "library",
+      "version": "1.32.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

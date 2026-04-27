@@ -1,0 +1,131 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:v4l-utils:v4l-utils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "alsa-lib-devel",
+      "clang",
+      "elfutils-libelf-devel",
+      "gcc",
+      "gettext",
+      "json-c-devel",
+      "kernel-headers",
+      "libbpf-devel",
+      "libjpeg-devel",
+      "make",
+      "meson >= 0.56",
+      "perl",
+      "systemd-devel"
+    ],
+    "Obsoletes": [
+      "edid-decode < 1"
+    ],
+    "Provides": [
+      "edid-decode = 1.32.0-1"
+    ],
+    "Requires": [
+      "libdvbv5(x86-64) = 1.32.0-1",
+      "libv4l(x86-64) = 1.32.0-1",
+      "systemd-udev",
+      "v4l-utils(x86-64) = 1.32.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/v4l-utils@1.32.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "25ee1d613348837fc2430683628759ea1d3dada1b3c3a6545c641454724f61a0",
+  "metadata_format": 2,
+  "package_dir": "v4l-utils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/v4l-utils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v4l-utils-1.32.0.tar.xz",
+        "gost12": "05f198582f6b5d81d225a48c92cc9ec32cfc4c561e673a05b7d80218ab0cdfa6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v4l-utils-1.32.0.tar.xz",
+        "remote_url": "http://www.linuxtv.org/downloads/v4l-utils//v4l-utils-1.32.0.tar.xz",
+        "sha256": "6828828a17775526eb93fb258a9294d1d1073d633c344dd71ecd4e7a1ffb7dfc",
+        "size": 1384024,
+        "token": "http://www.linuxtv.org/downloads/v4l-utils//v4l-utils-1.32.0.tar.xz",
+        "wanted": "v4l-utils-1.32.0.tar.xz"
+      },
+      {
+        "dst_name": "sbin-location.diff",
+        "gost12": "a85246defc546df72bdf6b22d16504e1301891b94d9a0ceb7c9be11876aa1e5f",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "sbin-location.diff",
+        "remote_url": "https://src.fedoraproject.org/rpms/v4l-utils/raw/rawhide/f/sbin-location.diff",
+        "sha256": "ac717a3a8791b7e3a99d033e5fc2a4b2e1aeb08c957d6001638b1b9e1805fa3f",
+        "size": 638,
+        "token": "https://src.fedoraproject.org/rpms/v4l-utils/raw/rawhide/f/sbin-location.diff",
+        "wanted": "sbin-location.diff"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.32.0-1",
+    "gost12": "f82d622c487f2ec56739ba836d79647d8b02afbe89918487659be552dae83062",
+    "license": "GPL-2.0-or-later AND GPL-2.0-only AND (GPL-2.0-only OR BSD-3-Clause) AND LicenseRef-Fedora-Public-Domain AND HPND-sell-variant",
+    "name_tag": "v4l-utils",
+    "preprocessed_sha256": "f00516c821094c252974e35607567a29bf5d0e6a0fdd04a8029260d165a3e014",
+    "release": "1",
+    "sha256": "8c40fe6572c2e4800c5ea07e13cafb70adeb646bfb80edfa1025fd1320c0cb38",
+    "summary": "Utilities for video4linux and DVB devices",
+    "url": "http://www.linuxtv.org/downloads/v4l-utils/",
+    "version": "1.32.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "src.fedoraproject.org",
+      "www.linuxtv.org"
+    ]
+  }
+}

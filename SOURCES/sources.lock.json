@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "v4l-utils-1.32.0.tar.xz",
+      "gost12": "05f198582f6b5d81d225a48c92cc9ec32cfc4c561e673a05b7d80218ab0cdfa6",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v4l-utils-1.32.0.tar.xz",
+      "remote_url": "http://www.linuxtv.org/downloads/v4l-utils//v4l-utils-1.32.0.tar.xz",
+      "sha256": "6828828a17775526eb93fb258a9294d1d1073d633c344dd71ecd4e7a1ffb7dfc",
+      "size": 1384024,
+      "token": "http://www.linuxtv.org/downloads/v4l-utils//v4l-utils-1.32.0.tar.xz",
+      "wanted": "v4l-utils-1.32.0.tar.xz"
+    },
+    {
+      "dst_name": "sbin-location.diff",
+      "gost12": "a85246defc546df72bdf6b22d16504e1301891b94d9a0ceb7c9be11876aa1e5f",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "sbin-location.diff",
+      "remote_url": "https://src.fedoraproject.org/rpms/v4l-utils/raw/rawhide/f/sbin-location.diff",
+      "sha256": "ac717a3a8791b7e3a99d033e5fc2a4b2e1aeb08c957d6001638b1b9e1805fa3f",
+      "size": 638,
+      "token": "https://src.fedoraproject.org/rpms/v4l-utils/raw/rawhide/f/sbin-location.diff",
+      "wanted": "sbin-location.diff"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "v4l-utils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.32.0-1",
+    "name": "v4l-utils",
+    "release": "1",
+    "version": "1.32.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "v4l-utils.spec",
+    "gost12": "f82d622c487f2ec56739ba836d79647d8b02afbe89918487659be552dae83062",
+    "preprocessed_sha256": "f00516c821094c252974e35607567a29bf5d0e6a0fdd04a8029260d165a3e014",
+    "sha256": "8c40fe6572c2e4800c5ea07e13cafb70adeb646bfb80edfa1025fd1320c0cb38"
+  }
+}
